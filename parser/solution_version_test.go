@@ -86,7 +86,7 @@ func TestSolutionVersionHashes(t *testing.T) {
 		}
 	}
 
-	for _, want := range []int{0, 1, 3, 5, 6, 7, 8} {
+	for _, want := range []int{0, 1, 3, 5, 6, 7, 8, 9} {
 		if !seen[want] {
 			t.Errorf("no test block for solution version %d", want)
 		}
